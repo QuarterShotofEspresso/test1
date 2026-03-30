@@ -1,0 +1,3 @@
+[submodule "blinky"]
+	path = blinky
+	url = git@github.com:UCR-CS122A/blinky.git
